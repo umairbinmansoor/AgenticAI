@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One-Year Diploma in Agentic AI</title>
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #6c757d;
+            --bg-color: #f8f9fa;
+            --text-color: #212529;
+            --card-bg: #ffffff;
+            --border-color: #dee2e6;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background-image: url('hero-image.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 8px;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            font-weight: 300;
+        }
+
+        .download-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+
+        .download-btn:hover {
+            background-color: #0b5ed7;
+        }
+
+        h2 {
+            font-size: 2em;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            page-break-before: always;
+        }
+        
+        h2:first-of-type {
+            page-break-before: auto;
+        }
+
+        h3 {
+            font-size: 1.5em;
+            color: var(--secondary-color);
+            margin-top: 30px;
+        }
+
+        .week-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .week-card h4 {
+            margin-top: 0;
+            font-size: 1.2em;
+            color: var(--text-color);
+        }
+
+        .week-card ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+        }
+
+        .week-card li {
+            margin-bottom: 8px;
+        }
+
+        .project-section h3 {
+            color: #198754; /* A green color for projects */
+        }
+
+        .summary-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+        .summary-table th, .summary-table td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+        }
+        .summary-table th {
+            background-color: #e9ecef;
+            font-weight: 600;
+        }
+        .summary-table td a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .summary-table td a:hover {
+            text-decoration: underline;
+        }
+
+        /* Print-specific styles */
+        @media print {
+            @page {
+                size: A4;
+                margin: 2cm;
+            }
+
+            body {
+                background-color: #fff;
+                color: #000;
+            }
+
+            .container {
+                max-width: 100%;
+                padding: 0;
+            }
+
+            .header {
+                background-image: none !important;
+                background-color: #f0f0f0 !important;
+                color: #000 !important;
+                padding: 20px;
+                border-radius: 0;
+                border-bottom: 2px solid #ccc;
+            }
+            
+            .header::before {
+                display: none;
+            }
+
+            .download-btn {
+                display: none;
+            }
+
+            h2 {
+                color: #000;
+                border-color: #ccc;
+            }
+
+            h3 {
+                color: #333;
+            }
+
+            .week-card {
+                border: 1px solid #ccc;
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+
+            .summary-table {
+                page-break-after: always;
+            }
+            .summary-table th, .summary-table td {
+                border: 1px solid #ccc;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1>One-Year Diploma in Agentic AI</h1>
+                <p>A comprehensive 48-week program on designing, building, and deploying intelligent agentic systems.</p>
+                <a href="javascript:window.print()" class="download-btn">Download as PDF</a>
+            </div>
+        </header>
+
+        <main>
+            <section id="summary">
+                <h2>Course Summary</h2>
+                <table class="summary-table">
+                    <thead>
+                        <tr>
+                            <th>Component</th>
+                            <th>Weeks</th>
+                            <th>Est. Time Commitment</th>
+                            <th>Assessment Weight</th>
+                            <th>Link</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Quarter 1: Foundations</td>
+                            <td>1-10</td>
+                            <td>8-10 hours/week</td>
+                            <td>20%</td>
+                            <td><a href="#q1">Go to Quarter 1</a></td>
+                        </tr>
+                        <tr>
+                            <td>Quarter 2: Core Components</td>
+                            <td>11-20</td>
+                            <td>8-10 hours/week</td>
+                            <td>20%</td>
+                            <td><a href="#q2">Go to Quarter 2</a></td>
+                        </tr>
+                        <tr>
+                            <td>Quarter 3: Advanced Architectures</td>
+                            <td>21-30</td>
+                            <td>10-12 hours/week</td>
+                            <td>20%</td>
+                            <td><a href="#q3">Go to Quarter 3</a></td>
+                        </tr>
+                        <tr>
+                            <td>Quarter 4: Specializations</td>
+                            <td>31-40</td>
+                            <td>10-12 hours/week</td>
+                            <td>10%</td>
+                            <td><a href="#q4">Go to Quarter 4</a></td>
+                        </tr>
+                        <tr>
+                            <td>Final Capstone Project</td>
+                            <td>41-48</td>
+                            <td>15+ hours/week</td>
+                            <td>30%</td>
+                            <td><a href="#project">Go to Project</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="introduction">
+                <h2>Program Overview</h2>
+                <p>This one-year diploma is designed to provide a deep, practical understanding of Agentic AI. The curriculum is structured into four 10-week quarters covering theory and practical examples, followed by an 8-week capstone project. Students will progress from foundational AI concepts to designing complex, multi-agent systems capable of solving real-world problems.</p>
+                
+                <h3>Eligibility Criteria</h3>
+                <ul>
+                    <li>An undergraduate degree in a Science or Engineering discipline.</li>
+                    <li>Intermediate proficiency in Python programming.</li>
+                    <li>Foundational understanding of Large Language Models (LLMs) and their basic principles.</li>
+                </ul>
+
+                <h3>Overall Program Learning Outcomes</h3>
+                <p>Upon completion of this diploma, students will be able to:</p>
+                <ul>
+                    <li>Design, build, and deploy end-to-end agentic AI systems to solve real-world business problems.</li>
+                    <li>Critically evaluate and select appropriate agent architectures, frameworks (e.g., LangChain, LlamaIndex), and reasoning techniques for a given task.</li>
+                    <li>Implement robust, production-ready agents with proper error handling, cost management, and security considerations.</li>
+                    <li>Lead the development of complex multi-agent systems, understanding the trade-offs between different coordination patterns.</li>
+                    <li>Analyze and articulate the ethical implications and societal impact of deploying autonomous AI systems.</li>
+                </ul>
+            </section>
+
+            <section id="q1">
+                <h2>Quarter 1: Foundations of AI and Agentic Systems (Weeks 1-10)</h2>
+                <p><strong>Learning Outcomes:</strong> By the end of this quarter, students will be able to:</p>
+                <ul>
+                    <li>Develop and debug Python scripts for simple automation tasks.</li>
+                    <li>Explain the core components of an AI agent (LLM, tools, memory, planning).</li>
+                    <li>Build a complete Retrieval-Augmented Generation (RAG) pipeline from scratch.</li>
+                    <li>Create and expose a basic REST API endpoint using FastAPI or Flask.</li>
+                </ul>
+                
+                <h3>Module 1: Introduction to AI and Python</h3>
+                <div class="week-card"><h4>Week 1: The Landscape of Artificial Intelligence</h4><ul><li>Theory: History of AI, key milestones, and the distinction between Narrow, General, and Super AI. Introduction to Machine Learning vs. Deep Learning.</li><li>Example: Setting up a Python environment (Anaconda, VS Code). Basic "Hello, World!" and data types.</li></ul></div>
+                <div class="week-card"><h4>Week 2: Python for AI</h4><ul><li>Theory: Core Python concepts: variables, loops, conditionals, functions, and data structures (lists, dictionaries).</li><li>Example: Writing a simple script to automate a file organization task.</li></ul></div>
+
+                <h3>Module 2: Core Concepts of Agentic AI</h3>
+                <div class="week-card"><h4>Week 3: What is an AI Agent?</h4><ul><li>Theory: Defining agents as systems that perceive, decide, and act. The role of LLMs as the "brain".</li><li>Example: Interacting with a pre-built chatbot and analyzing its limitations.</li></ul></div>
+                <div class="week-card"><h4>Week 4: The Spectrum of Agency</h4><ul><li>Theory: The 4 Types of Agentic Systems". Exploring Rule-Based, Workflow, Semi-Autonomous, and Autonomous agents.</li><li>Example: Designing a flowchart for a rule-based system vs. a semi-autonomous one for a given problem.</li></ul></div>
+                <div class="week-card"><h4>Week 5: Tools: The Hands of an Agent</h4><ul><li>Theory: What are Tools in AI?". Understanding how APIs and function calling enable agents to execute tasks.</li><li>Example: Calling a public API (e.g., a weather API) with Python.</li></ul></div>
+                <div class="week-card"><h4>Week 6: LLMs and Prompt Engineering</h4><ul><li>Theory: Overview of LLMs (Transformers, attention). Fundamentals of prompt engineering: temperature, top-p, system vs. user prompts, and few-shot learning.</li><li>Example: Experimenting with different temperatures and prompts to see how LLM output changes for the same task.</li></ul></div>
+
+                <h3>Module 3: Grounding Agents with Data</h3>
+                <div class="week-card"><h4>Week 7: RAG - Retrieval-Augmented Generation</h4><ul><li>Theory: What is RAG?". How RAG grounds LLMs in factual, private data to reduce hallucination.</li><li>Example: Building a simple RAG system over a small text file using a vector library.</li></ul></div>
+                <div class="week-card"><h4>Week 8: Data for RAG: Chunking and Embedding</h4><ul><li>Theory: Strategies for splitting documents (chunking) and the concept of vector embeddings for semantic search.</li><li>Example: Experimenting with different chunking sizes and observing their effect on retrieval quality.</li></ul></div>
+                <div class="week-card"><h4>Week 9: Introduction to Vector Databases</h4><ul><li>Theory: What are vector databases (e.g., Pinecone, Chroma) and why are they essential for scalable RAG?</li><li>Example: Storing and querying embeddings in a local vector database like ChromaDB.</li></ul></div>
+                <div class="week-card"><h4>Week 10: Introduction to API Development</h4><ul><li>Theory: Fundamentals of REST APIs. Introduction to building simple APIs with Python using FastAPI or Flask.</li><li>Project: Build a simple RAG API endpoint that takes a question and returns an answer.</li></ul></div>
+            </section>
+
+            <section id="q2">
+                <h2>Quarter 2: Core Components of Agentic Systems (Weeks 11-20)</h2>
+                <p><strong>Learning Outcomes:</strong> By the end of this quarter, students will be able to:</p>
+                <ul>
+                    <li>Build agents that incorporate advanced reasoning patterns (e.g., ReAct) and memory.</li>
+                    <li>Critically evaluate and choose between agentic frameworks like LangChain and LlamaIndex.</li>
+                    <li>Implement robust error handling, fallbacks, and retries within an agentic workflow.</li>
+                    <li>Utilize observability tools to trace, debug, and analyze agent behavior.</li>
+                </ul>
+
+                <h3>Module 4: Advanced Agentic Behavior</h3>
+                <div class="week-card"><h4>Week 11: Planning and Reasoning</h4><ul><li>Theory: Planning in Agents". Introduction to reasoning techniques like Chain-of-Thought and ReAct (Reason+Act).</li><li>Example: Prompting an LLM to "think step-by-step" to solve a logic puzzle.</li></ul></div>
+                <div class="week-card"><h4>Week 12: Memory in Agents</h4><ul><li>Theory: Differentiating between short-term (conversational) and long-term (persistent) memory.</li><li>Example: Implementing a simple conversational memory buffer for a chatbot.</li></ul></div>
+                <div class="week-card"><h4>Week 13: Agentic RAG</h4><ul><li>Theory: Agentic RAG". Moving from single-shot RAG to iterative retrieval within an agent's reasoning loop.</li><li>Example: Sketching an agent that retrieves, reflects on the retrieved content, and decides if it needs to retrieve more.</li></ul></div>
+
+                <h3>Module 5: Building with Agentic Frameworks</h3>
+                <div class="week-card"><h4>Week 14: Introduction to LangChain</h4><ul><li>Theory: Overview of the LangChain ecosystem, its core components (Chains, Agents, Tools), and the LangChain Expression Language (LCEL).</li><li>Example: Building a simple agent with LangChain that uses a search engine as a tool.</li></ul></div>
+                <div class="week-card"><h4>Week 15: Building Custom Tools</h4><ul><li>Theory: How to wrap any function or API into a tool that an agent can use. Defining tool schemas and descriptions.</li><li>Example: Creating a custom LangChain tool for a calculator or a currency converter.</li></ul></div>
+                <div class="week-card"><h4>Week 16: LlamaIndex and Framework Comparison</h4><ul><li>Theory: Introduction to LlamaIndex. Comparative analysis: When to use LangChain (for agentic control flows) vs. LlamaIndex (for complex RAG).</li><li>Example: Rebuilding the Week 14 agent using LlamaIndex to compare the developer experience.</li></ul></div>
+
+                <h3>Module 6: Structuring and Scaling</h3>
+                <div class="week-card"><h4>Week 17: State Management in Agents</h4><ul><li>Theory: The importance of tracking an agent's state to handle failures, retries, and long-running tasks.</li><li>Example: Using a framework like LangGraph to define an agent as a state machine.</li></ul></div>
+                <div class="week-card"><h4>Week 18: Error Handling & Degradation</h4><ul><li>Theory: Strategies for making agents robust. Implementing retries, fallbacks, and human-in-the-loop escalations.</li><li>Example: Adding a retry mechanism to a tool call within a LangChain agent.</li></ul></div>
+                <div class="week-card"><h4>Week 19: Observability and Evaluation</h4><ul><li>Theory: The criticality of logging, tracing (e.g., LangSmith), and evaluating agent performance.</li><li>Example: Setting up basic logging for an agent's tool calls and LLM responses.</li></ul></div>
+                <div class="week-card"><h4>Week 20: Quarter 2 Review and Mini-Project</h4><ul><li>Theory: Review of advanced components and frameworks.</li><li>Project: Build a semi-autonomous research agent using LangChain that can answer complex questions by searching the web and summarizing findings.</li></ul></div>
+            </section>
+
+            <section id="q3">
+                <h2>Quarter 3: Advanced Architectures and Responsible AI (Weeks 21-30)</h2>
+                <p><strong>Learning Outcomes:</strong> By the end of this quarter, students will be able to:</p>
+                <ul>
+                    <li>Design and implement a multi-agent system to solve a complex problem collaboratively.</li>
+                    <li>Apply cost optimization techniques, including caching and token-efficient design, to agentic workflows.</li>
+                    <li>Identify and mitigate common security vulnerabilities in agentic systems, such as prompt injection.</li>
+                    <li>Package and deploy an agentic application as a containerized service.</li>
+                </ul>
+
+                <h3>Module 7: Multi-Agent Systems</h3>
+                <div class="week-card"><h4>Week 21: Introduction to Multi-Agent Systems</h4><ul><li>Theory: Multi-Agent Systems". Why and when to use multiple agents. Specialization and parallelization.</li><li>Example: Designing a two-agent system on paper: one "researcher" and one "writer".</li></ul></div>
+                <div class="week-card"><h4>Week 22: Multi-Agent Coordination Patterns</h4><ul><li>Theory: Hierarchical (orchestrator) vs. Flat (peer-to-peer) communication patterns.</li><li>Example: Comparing CrewAI (hierarchical) with AutoGen (more flexible) for a collaborative task.</li></ul></div>
+                <div class="week-card"><h4>Week 23: Building a Multi-Agent Team with CrewAI</h4><ul><li>Theory: Core concepts of CrewAI: Agents, Tasks, and Crews. Defining roles and backstories for agents.</li><li>Example: Implementing a simple marketing team with a "Market Analyst" agent and a "Copywriter" agent.</li></ul></div>
+
+                <h3>Module 8: Cost, Optimization, and Deployment</h3>
+                <div class="week-card"><h4>Week 24: Cost Optimization and Token Management</h4><ul><li>Theory: Understanding API costs for different models. Caching strategies (semantic vs. exact), and designing token-efficient prompts.</li><li>Example: Calculating the estimated cost of an agentic workflow and implementing a simple caching mechanism.</li></ul></div>
+                <div class="week-card"><h4>Week 25: Deployment and Infrastructure</h4><ul><li>Theory: Strategies for deploying agents as APIs. Containerization with Docker, serverless options, and monitoring for performance and cost.</li><li>Example: Packaging the Week 10 RAG API into a Docker container.</li></ul></div>
+
+                <h3>Module 9: Responsible and Real-World AI</h3>
+                <div class="week-card"><h4>Week 26: Security for Agentic Systems</h4><ul><li>Theory: Risks of agentic AI, including prompt injection, insecure tools, and data leakage. Guardrails and sandboxing.</li><li>Example: Demonstrating a simple prompt injection attack on a naive agent.</li></ul></div>
+                <div class="week-card"><h4>Week 27: Ethics and Alignment</h4><ul><li>Theory: The importance of building fair, unbiased, and transparent AI. Constitutional AI and other alignment techniques.</li><li>Example: Debating ethical dilemmas for autonomous agents (e.g., a medical diagnosis agent).</li></ul></div>
+                <div class="week-card"><h4>Week 28: Real-World Agentic Systems</h4><ul><li>Theory: Deconstructing how products like customer service bots (e.g., Intercom), coding copilots (e.g., GitHub Copilot), and research assistants (e.g., Perplexity) work.</li><li>Example: Interacting with a public-facing customer service bot and identifying its probable tools and limitations.</li></ul></div>
+                <div class="week-card"><h4>Week 29: The Future of Agentic AI</h4><ul><li>Theory: What's Ahead". Discussing trends like hybrid reasoning models, advanced memory, and protocol standardization (A2A).</li><li>Example: Brainstorming a future agentic product that leverages these upcoming trends.</li></ul></div>
+                <div class="week-card"><h4>Week 30: Quarter 3 Review and Mini-Project</h4><ul><li>Theory: Review of multi-agent systems and responsible AI.</li><li>Project: Design (and optionally build a prototype of) a multi-agent system for a complex task, including a section on security and ethical considerations.</li></ul></div>
+            </section>
+
+            <section id="q4">
+                <h2>Quarter 4: Specializations and Advanced Applications (Weeks 31-40)</h2>
+                <p><strong>Learning Outcomes:</strong> By the end of this quarter, students will be able to:</p>
+                <ul>
+                    <li>Develop specialized agents capable of performing tasks in software engineering and data analysis.</li>
+                    <li>Analyze and articulate the unique constraints of building agents for regulated domains like finance and healthcare.</li>
+                    <li>Architect a complete, end-to-end agentic system, from problem definition to a detailed deployment plan.</li>
+                    <li>Effectively manage, document, and present a complex, multi-week AI project.</li>
+                </ul>
+
+                <h3>Module 10: Agents for Software Engineering</h3>
+                <div class="week-card"><h4>Week 31: Code Generation and Understanding</h4><ul><li>Theory: How LLMs can write, explain, and refactor code. The rise of AI coding assistants.</li><li>Example: Using an agent to generate unit tests for a given Python function.</li></ul></div>
+                <div class="week-card"><h4>Week 32: Autonomous SWE Agents</h4><ul><li>Theory: Exploring the concept of agents that can take a GitHub issue, write code, run tests, and create a pull request.</li><li>Example: Experimenting with an open-source SWE agent framework like Devin or OpenDevin on a toy repository.</li></ul></div>
+
+                <h3>Module 11: Agents for Data and Business</h3>
+                <div class="week-card"><h4>Week 33: Data Analysis Agents</h4><ul><li>Theory: Agents that can understand natural language questions, write and execute SQL or Python code, and generate insights from data.</li><li>Example: Connecting an agent to a CSV file and asking it to find correlations or create a plot.</li></ul></div>
+                <div class="week-card"><h4>Week 34: Business Process Automation (BPA) Agents</h4><ul><li>Theory: Using agents to automate internal workflows like invoice processing, employee onboarding, or CRM updates.</li><li>Example: Designing a workflow for an agent that automates expense report approvals.</li></ul></div>
+
+                <h3>Module 12: Domain-Specific Agents</h3>
+                <div class="week-card"><h4>Week 35: Agents for Finance</h4><ul><li>Theory: Use cases in financial analysis, fraud detection, and automated reporting. Compliance and data privacy constraints.</li><li>Example: Designing an agent that extracts key figures from a quarterly earnings report.</li></ul></div>
+                <div class="week-card"><h4>Week 36: Agents for Healthcare and Legal</h4><ul><li>Theory: Challenges and opportunities for agents in healthcare (e.g., patient data summary) and legal (e.g., contract analysis). HIPAA and other regulatory considerations.</li><li>Example: Scoping a project for a legal RAG agent that can identify clauses in a specific type of contract.</li></ul></div>
+
+                <h3>Module 13: Final Project Preparation</h3>
+                <div class="week-card"><h4>Week 37: Defining a Capstone Project</h4><ul><li>Workshop: Brainstorming and scoping a final project. Identifying a real-world problem to solve with an agentic system.</li></ul></div>
+                <div class="week-card"><h4>Week 38: System Design and Architecture</h4><ul><li>Workshop: Designing the architecture for the capstone project. Choosing the right agent type, frameworks, and tools.</li></ul></div>
+                <div class="week-card"><h4>Week 39: Project Management and Presentation Skills</h4><ul><li>Workshop: How to manage an AI project, set milestones, and effectively present the final result.</li></ul></div>
+                <div class="week-card"><h4>Week 40: Finalizing Project Proposals</h4><ul><li>Activity: Students submit their final project proposals for review and feedback before starting the capstone.</li></ul></div>
+            </section>
+
+            <section id="project" class="project-section">
+                <h2>Final Capstone Project (Weeks 41-48)</h2>
+                <p>The final 8 weeks are dedicated to a hands-on capstone project where students will build a functional agentic system to solve a meaningful problem.</p>
+
+                <h3>Part 1: MVP Development (Weeks 41-44)</h3>
+                <div class="week-card">
+                    <h4>Objective: Build a Minimum Viable Product (MVP) of your agent.</h4>
+                    <ul>
+                        <li><strong>Week 41:</strong> Setup project environment, version control, and initial scaffolding.</li>
+                        <li><strong>Week 42:</strong> Implement the core agent logic with at least one primary tool.</li>
+                        <li><strong>Week 43:</strong> Integrate a basic memory or RAG system for context.</li>
+                        <li><strong>Week 44:</strong> Internal demo of the MVP and gathering feedback for Part 2.</li>
+                    </ul>
+                </div>
+
+                <h3>Part 2: Advanced Features and Evaluation (Weeks 45-48)</h3>
+                <div class="week-card">
+                    <h4>Objective: Enhance the MVP with advanced features and rigorously evaluate its performance.</h4>
+                    <ul>
+                        <li><strong>Week 45:</strong> Add secondary tools, a more complex reasoning loop, or transition to a multi-agent architecture.</li>
+                        <li><strong>Week 46:</strong> Implement robust evaluation and testing. Define success metrics and test the agent against them.</li>
+                        <li><strong>Week 47:</strong> Finalize the project, prepare documentation, and create a presentation.</li>
+                        <li><strong>Week 48:</strong> Final Project Showcase. Present the agent, its architecture, and the evaluation results.</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script>
+        // The download button uses the browser's print functionality.
+        // The @media print CSS styles ensure it's formatted correctly for PDF.
+    </script>
+</body>
+</html>
